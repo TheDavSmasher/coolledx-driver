@@ -181,6 +181,7 @@ class CoolLED:
         """Get the initialize command byte."""
         return 0x23
 
+
 class CoolLEDOriginal(CoolLED):
     """CoolLEDOriginal hardware implementation.
     Original is a fixed 12x48 matrix.  We don't currently do anything to support it.
@@ -210,6 +211,7 @@ class CoolLEDOriginal(CoolLED):
         """Return fixed mono color mode."""
         return COLOR_TYPE_MONO
 
+
 class CoolLEDA(CoolLED):
     """CoolLEDA hardware implementation.
     Characteristics:
@@ -228,11 +230,13 @@ class CoolLEDA(CoolLED):
 
     def get_device_height(self):
         """Return fixed 16pixel height."""
-        return 16;
+        return 16
 
     def get_device_width(self):
         """Return fixed 32pixel width."""
-        return 32;
+        return 32
+
+
 class CoolLEDX(CoolLED):
     """CoolLEDX hardware implementation."""
 
@@ -243,6 +247,7 @@ class CoolLEDX(CoolLED):
     def get_message_handler(self) -> MessageHandler:
         """Get the message handler for this hardware.  Uses the CoolLEDX message handler."""
         return CoolLEDXMessageHandler()
+
 
 class CoolLEDS(CoolLED):
     """CoolLEDS hardware implementation. (S = Secure)
@@ -260,6 +265,7 @@ class CoolLEDS(CoolLED):
         """Get the implementation note for the hardware."""
         return "This device has not been implemented - requires special security handling.  Contributions welcome!"
 
+
 class CoolLEDM(CoolLED):
     """CoolLEDM hardware implementation.
     Characteristics:
@@ -274,6 +280,7 @@ class CoolLEDM(CoolLED):
     def get_message_handler(self) -> MessageHandler:
         """Get the message handler for this hardware.  Uses the CoolLEDM message handler."""
         return CoolLEDMMessageHandler()
+
 
 class CoolLEDU(CoolLED):
     """CoolLEDU hardware implementation. (U = ?)
@@ -290,6 +297,7 @@ class CoolLEDU(CoolLED):
         """Get the message handler for this hardware.  Uses the CoolLEDU message handler."""
         return CoolLEDUMessageHandler()
 
+
 class CoolLEDUD(CoolLED):
     """CoolLEDUD hardware implementation. (UD = Urban Display (bikes))
     Characteristics:
@@ -304,6 +312,7 @@ class CoolLEDUD(CoolLED):
         """Get the message handler for this hardware.  Uses the CoolLEDU message handler."""
         return CoolLEDUMessageHandler()
 
+
 class CoolLEDMX(CoolLED):
     """CoolLEDMX hardware implementation. (MX = matrix eXtended)
     Characteristics:
@@ -317,6 +326,7 @@ class CoolLEDMX(CoolLED):
     def get_message_handler(self) -> MessageHandler:
         """Get the message handler for this hardware.  Uses the CoolLEDMX message handler."""
         return CoolLEDMXMessageHandler()
+
 
 class CoolLEDUX(CoolLED):
     """CoolLEDUX hardware implementation. (UX = ultra eXtended)
