@@ -4,7 +4,28 @@ from enum import IntEnum, StrEnum
 
 __version__ = "0.0.1"
 
-__all__: list[str] = []
+__all__: list[str] = [
+    "Mode",
+    "HeightTreatment",
+    "WidthTreatment",
+    "HorizontalAlignment",
+    "VerticalAlignment",
+    "DEFAULT_START_COLOR_MARKER",
+    "DEFAULT_END_COLOR_MARKER",
+    "DEFAULT_FONT",
+    "DEFAULT_FONT_SIZE",
+    "DEFAULT_COLOR",
+    "DEFAULT_BACKGROUND_COLOR",
+    "DEFAULT_ANIMATION_SPEED",
+    "DEFAULT_ON_OFF",
+    "DEFAULT_MODE",
+    "DEFAULT_LOGGING",
+    "DEFAULT_WIDTH_TREATMENT",
+    "DEFAULT_HEIGHT_TREATMENT",
+    "DEFAULT_HORIZONTAL_ALIGNMENT",
+    "DEFAULT_VERTICAL_ALIGNMENT",
+    "DEFAULT_FUNKY"
+]
 
 
 class Mode(IntEnum):
