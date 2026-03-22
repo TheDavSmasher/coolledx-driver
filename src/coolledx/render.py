@@ -244,11 +244,11 @@ def get_separate_pixel_bytefields_for_animation(
     :param sign_width: All animations must be forced into exactly the sign width
     :param sign_height: Should be the screen height always
     :param background_color: Color to use for fill pixels (outside the image)
-    :param width_treatment: How to treat width scaling
-    :param height_treatment: How to treat height scaling
+    :param _width_treatment: How to treat width scaling
+    :param _height_treatment: How to treat height scaling
     :param horizontal_alignment: How to align horizontally
     :param vertical_alignment: How to align vertically
-    :return: Tuple of red, green, blue bytefields
+    :return: Tuple of red, green, blue bytearray fields
     """
     # TODO:  Use width_treatment and height_treatment to scale the animation to
     #  the sign's size

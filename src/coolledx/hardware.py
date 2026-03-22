@@ -21,6 +21,7 @@ COLOR_TYPE_MONO = 0x00
 COLOR_TYPE_7COLOR = 0x01
 COLOR_TYPE_FULLRGB = 0x02
 
+
 class CoolLED:
     """Base class for CoolLED hardware definitions."""
 

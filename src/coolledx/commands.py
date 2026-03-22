@@ -152,16 +152,16 @@ class Command(abc.ABC, BasicProtocol):
         return False
 
     @staticmethod
-    def split_bytearray(data: bytearray, chunksize: int) -> list[bytearray]:
+    def split_bytearray(data: bytearray, chunk_size: int) -> list[bytearray]:
         """Split a bytearray into chunks of the specified size."""
         chunks = [data]
 
-        # split the last chunk as long as it is larger than chunksize
+        # split the last chunk as long as it is larger than chunk_size
         while True:
             i = len(chunks) - 1
-            if len(chunks[i]) > chunksize:
-                chunks.append(chunks[i][chunksize:])
-                chunks[i] = chunks[i][:chunksize]
+            if len(chunks[i]) > chunk_size:
+                chunks.append(chunks[i][chunk_size:])
+                chunks[i] = chunks[i][:chunk_size]
             else:
                 return chunks
 
@@ -185,7 +185,7 @@ class Command(abc.ABC, BasicProtocol):
             formatted_chunk = bytearray()
             # unknown single 0x00 byte TODO
             formatted_chunk += b"\x00"
-            # length of the playload before it was split (16-bit)
+            # length of the payload before it was split (16-bit)
             formatted_chunk += len(data).to_bytes(2, byteorder="big")
             # current chunk-number (16-bit)
             formatted_chunk += chunk_id.to_bytes(2, byteorder="big")
