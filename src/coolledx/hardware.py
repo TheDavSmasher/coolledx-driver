@@ -92,92 +92,111 @@ class CoolLED:
         """Get the device firmware version."""
         return self.device_firmware_version
 
-    def cmdbyte_music(self) -> int:
+    @staticmethod
+    def cmdbyte_music() -> int:
         """Get the music command byte."""
         return 0x01
 
-    def cmdbyte_text(self) -> int:
+    @staticmethod
+    def cmdbyte_text() -> int:
         """Get the text command byte."""
         return 0x02
 
-    def cmdbyte_image(self) -> int:
+    @staticmethod
+    def cmdbyte_image() -> int:
         """Get the image command byte."""
         return 0x03
 
-    def cmdbyte_animation(self) -> int:
+    @staticmethod
+    def cmdbyte_animation() -> int:
         """Get the animation command byte."""
         return 0x04
 
-    def cmdbyte_icon(self) -> int:
+    @staticmethod
+    def cmdbyte_icon() -> int:
         """Get the icon command byte."""
         return 0x05
 
     # Unproven - reference in docs somewhere
     # On the CoolLedM, this was sent with parameter 1F
     # before sending text.
-    def cmdbyte_buttonoff(self) -> int:
+    @staticmethod
+    def cmdbyte_buttonoff() -> int:
         """Get the button off command byte."""
         return 0x05
 
-    def cmdbyte_mode(self) -> int:
+    @staticmethod
+    def cmdbyte_mode() -> int:
         """Get the mode command byte."""
         return 0x06
 
-    def cmdbyte_speed(self) -> int:
+    @staticmethod
+    def cmdbyte_speed() -> int:
         """Get the speed command byte."""
         return 0x07
 
-    def cmdbyte_brightness(self) -> int:
+    @staticmethod
+    def cmdbyte_brightness() -> int:
         """Get the brightness command byte."""
         return 0x08
 
-    def cmdbyte_switch(self) -> int:
+    @staticmethod
+    def cmdbyte_switch() -> int:
         """Get the switch command byte."""
         return 0x09
 
     # Unproven - reference in docs somewhere
-    def cmdbyte_xfer(self) -> int:
+    @staticmethod
+    def cmdbyte_xfer() -> int:
         """Get the transfer command byte."""
         return 0x0A
 
     # Works on CoolLEDM
-    def cmdbyte_invertdisplay(self) -> int:
+    @staticmethod
+    def cmdbyte_invertdisplay() -> int:
         """Get the invert display command byte."""
         return 0x0C
 
     # Saw this on a CoolLEDM before sending text.
     # Was followed by 28 28 28 28 28 28 28 00
-    def cmdbyte_clearmaybe(self) -> int:
+    @staticmethod
+    def cmdbyte_clearmaybe() -> int:
         """Get the clear maybe command byte."""
         return 0x0D
 
     # Unproven - reference in docs somewhere
-    def cmdbyte_showicon(self) -> int:
+    @staticmethod
+    def cmdbyte_showicon() -> int:
         """Get the show icon command byte."""
         return 0x11
 
     # Unproven - reference in docs somewhere
-    def cmdbyte_powerdown(self) -> int:
+    @staticmethod
+    def cmdbyte_powerdown() -> int:
         """Get the power down command byte."""
         return 0x12
 
     # Unproven - this is supposed to turn on and initialize
-    def cmdbyte_buttonon(self) -> int:
+    @staticmethod
+    def cmdbyte_buttonon() -> int:
         """Get the button on command byte."""
         return 0x13
 
     # Unproven - reference in docs somewhere
-    def cmdbyte_invertorsomething(self) -> int:
+    @staticmethod
+    def cmdbyte_invertorsomething() -> int:
         """Get the invert or something command byte."""
         return 0x15
 
     # Saw the app send this to CoolLEDM and get back 01 ff 00 01 00
-    def cmdbyte_requestsomething(self) -> int:
+    @staticmethod
+    def cmdbyte_requestsomething() -> int:
         """Get the request something command byte."""
         return 0x1F
 
     # This one seems to actually work, at least on a CoolLEDM
-    def cmdbyte_initialize(self) -> int:
+    @staticmethod
+    def cmdbyte_initialize() -> int:
         """Get the initialize command byte."""
         return 0x23
 

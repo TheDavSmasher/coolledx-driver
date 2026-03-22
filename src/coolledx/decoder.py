@@ -83,7 +83,8 @@ class CoolCommand:
         self.command = raw_command_bytes[3:-1]
         self.action = self.action_string()
 
-    def decode_command(self, raw_command_bytes: bytearray) -> bytearray:
+    @staticmethod
+    def decode_command(raw_command_bytes: bytearray) -> bytearray:
         """
         Decode the command bytes.  A byte of 0x02 means that the next byte should be
         interpreted as value - 0x04 -- so for example, "02:05" would be 0x01, "02:06"
