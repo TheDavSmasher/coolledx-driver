@@ -24,7 +24,7 @@ from coolledx import (
     WidthTreatment,
 )
 
-from .basic_protocol import BasicProtocol
+from coolledx.protocol.basic_protocol import BasicProtocol
 from .hardware import CoolLED
 from .render import (
     create_animation_payload,
