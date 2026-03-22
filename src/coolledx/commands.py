@@ -151,8 +151,6 @@ class Command(abc.ABC, BasicProtocol):
         """Check if this is a raw command that shouldn't be encoded/escaped."""
         return False
 
-
-
     @staticmethod
     def split_bytearray(data: bytearray, chunksize: int) -> list[bytearray]:
         """Split a bytearray into chunks of the specified size."""
