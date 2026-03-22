@@ -33,25 +33,27 @@ class CoolLED:
     @classmethod
     def get_class_for_string(cls, device_type: str) -> type["CoolLED"]:
         """Get the class for the given device type."""
-        if device_type == "CoolLED":
-            return CoolLEDOriginal
-        if device_type == "CoolLEDA":
-            return CoolLEDA
-        if device_type == "CoolLEDX":
-            return CoolLEDX
-        if device_type == "CoolLEDS":
-            return CoolLEDS
-        if device_type == "CoolLEDM":
-            return CoolLEDM
-        if device_type == "CoolLEDU":
-            return CoolLEDU
-        if device_type == "CoolLEDUD" or device_type == "iLedBike":
-            return CoolLEDUD
-        if device_type == "CoolLEDMX":
-            return CoolLEDMX
-        if device_type == "CoolLEDUX":
-            return CoolLEDUX
-        raise ValueError(f"Unknown device type: {device_type}")
+        match device_type:
+            case "CoolLED":
+                return CoolLEDOriginal
+            case "CoolLEDA":
+                return CoolLEDA
+            case "CoolLEDX":
+                return CoolLEDX
+            case "CoolLEDS":
+                return CoolLEDS
+            case "CoolLEDM":
+                return CoolLEDM
+            case "CoolLEDU":
+                return CoolLEDU
+            case "CoolLEDUD" | "iLedBike":
+                return CoolLEDUD
+            case "CoolLEDMX":
+                return CoolLEDMX
+            case "CoolLEDUX":
+                return CoolLEDUX
+            case _:
+                raise ValueError(f"Unknown device type: {device_type}")
 
     def __init__(self, device_width: int, device_height: int, device_color_mode: int, device_firmware_version: int) -> None:
         """Initialize the hardware definition."""
